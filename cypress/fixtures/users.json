@@ -1,0 +1,24 @@
+{
+  "validUser": {
+    "name": "Anita Test",
+    "email": "anitaokezie2027@gmail.com",
+    "password": "MyPassword123!"
+  },
+
+  "invalidUser": {
+    "email": "wronguser@gmail.com",
+    "password": "wrongpassword"
+  },
+
+  "newUser": {
+    "name": "Anita New",
+    "email": "anitanew456@gmail.com",
+    "password": "Password123!"
+  },
+
+  "invalidEmailUser": {
+    "name": "Anita Invalid",
+    "email": "invalidemail.com",
+    "password": "Invalid@123"
+  }
+}
